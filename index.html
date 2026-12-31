@@ -3,11 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <!-- Keep this title identical to the one Home.jsx sets at runtime. A
-         mismatch between the served HTML and the rendered DOM is a signal
-         Google is free to resolve by writing its own title instead. -->
-    <title>Kings County Softball League — Schedules, Scores &amp; Standings</title>
+    <title>Kings County Softball League | Brooklyn, NY</title>
     <meta
       name="description"
       content="Find upcoming games, field locations, the full season schedule, division standings and team rosters for the Kings County Softball League in Brooklyn, NY."
@@ -87,18 +83,14 @@
     <script type="module" crossorigin src="/src/main.jsx"></script>
   </head>
   <body>
-    <div id="root"></div>
-
-    <!-- Google renders JavaScript, but Bing and most link scrapers are far less
-         reliable at it. This gives them something real, and tells a human with
-         JS disabled what the site is. -->
-    <noscript>
-      <h1>Kings County Softball League</h1>
-      <p>
-        Schedules, scores, standings, team rosters, field locations and league
-        rules for the Kings County Softball League in Brooklyn, New York.
-      </p>
-      <p>This site needs JavaScript enabled to show live schedules and standings.</p>
-    </noscript>
+    <div id="root">
+      <noscript>
+        <h1>Kings County Softball League</h1>
+        <p>
+          Find schedules, scores, standings, team rosters, field locations and league
+          rules for the Kings County Softball League in Brooklyn, New York.
+        </p>
+      </noscript>
+    </div>
   </body>
 </html>

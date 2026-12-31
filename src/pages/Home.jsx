@@ -35,7 +35,7 @@ export default function Home() {
   // say. The old copy led on announcements, which is part of why the Google
   // result was a wall of registration phone numbers.
   usePageMeta({
-    fullTitle: `${LEAGUE.name} — Schedules, Scores & Standings`,
+    fullTitle: `${LEAGUE.name} | Brooklyn, NY`,
     description:
       'Find upcoming games, field locations, the full season schedule, division standings and team rosters for the Kings County Softball League in Brooklyn, NY.',
   })
