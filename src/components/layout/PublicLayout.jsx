@@ -183,6 +183,7 @@ export default function PublicLayout() {
         <div className={`wrap ${styles.footerInner}`}>
           <div className={styles.footerText}>
             <span className={styles.footerName}>{LEAGUE.name}</span>
+            <span className={styles.footerMeta}>Brooklyn, NY</span>
             <span className={styles.footerMeta}>
               © {new Date().getFullYear()}
               {LEAGUE.email && (

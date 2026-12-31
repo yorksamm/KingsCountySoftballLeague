@@ -147,7 +147,7 @@ export default function AdminAnnouncements() {
     <div>
       <AdminPageHeader
         title="Announcements"
-        description="Published announcements are the body of the home page, newest first. Marking one Important also puts it in the orange banner on every page. Unpublished announcements aren't readable by the public at all — that's enforced by a database policy, not just hidden in the UI."
+        description="Published announcements are posted newest first. Marking one Important puts it in the orange banner on every page. Unpublished announcements aren't readable by the public at all"
       >
         <Button variant="primary" onClick={() => open(null)}>New announcement</Button>
       </AdminPageHeader>

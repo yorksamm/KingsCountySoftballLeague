@@ -111,7 +111,7 @@ export default function AdminFields() {
     <div>
       <AdminPageHeader
         title="Fields"
-        description="Notes appear on the public game cards — parking, entrances, landmarks. Drag the handle (or press ↑ / ↓ on it) to change the order fields appear in dropdowns."
+        description="Notes appear on the public game cards — parking, entrances, landmarks."
       >
         <Button variant="primary" onClick={() => open(null)}>New field</Button>
       </AdminPageHeader>

@@ -75,9 +75,6 @@ export default function Schedule() {
       <header className={styles.pageHead}>
         <div>
           <h1 className={styles.title}>Schedule</h1>
-          <p className={styles.subtitle}>
-            Full season. Each card is one matchup — Game 1 and Game 2 together.
-          </p>
         </div>
       </header>
 

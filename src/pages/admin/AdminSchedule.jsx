@@ -180,7 +180,7 @@ export default function AdminSchedule() {
     <div>
       <AdminPageHeader
         title="Schedule"
-        description="One row per game. Two rows sharing the same date, field, and pair of teams form a double header — a third is rejected automatically, and swapping who is home in Game 2 is allowed."
+        description="One row per game. Two rows sharing the same date, field, and pair of teams form a double header"
       >
         <Button onClick={() => setImportOpen(true)}>Import CSV</Button>
         <Button variant="primary" onClick={() => open(null)}>New game</Button>

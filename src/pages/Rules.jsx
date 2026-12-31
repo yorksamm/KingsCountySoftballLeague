@@ -20,7 +20,7 @@ export default function Rules() {
         <div>
           <h1 className={styles.title}>League Rules</h1>
           <p className={styles.subtitle}>
-            The official {LEAGUE.short} rulebook. Opens as a PDF in a new tab.
+            The official {LEAGUE.short} rulebook.
           </p>
         </div>
       </header>

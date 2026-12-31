@@ -182,7 +182,7 @@ export default function AdminResults() {
     <div>
       <AdminPageHeader
         title="Game Results"
-        description="One row per game. Edited rows are highlighted — nothing is written until you press Save all changes. For a long slate, download the sheet, fill it in offline, and upload it back."
+        description="One row per game. For a long slate, download the sheet, fill it in offline, and upload it back."
       >
         <Button onClick={download} disabled={loading || !rows.length}>Download sheet</Button>
         <Button onClick={() => setImportOpen(true)} disabled={loading}>Upload scores</Button>

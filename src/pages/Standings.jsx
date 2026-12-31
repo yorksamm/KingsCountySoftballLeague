@@ -56,10 +56,6 @@ export default function Standings() {
       <header className={styles.pageHead}>
         <div>
           <h1 className={styles.title}>Standings</h1>
-          <p className={styles.subtitle}>
-            Sorted by win percentage, then run differential. Updated the moment a
-            result is entered.
-          </p>
         </div>
       </header>
 

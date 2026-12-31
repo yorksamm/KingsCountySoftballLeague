@@ -71,7 +71,7 @@ export default function AdminRules() {
     <div>
       <AdminPageHeader
         title="Rules PDF"
-        description="One active rulebook at a time. Uploading a replacement swaps the public link immediately and deletes the previous file."
+        description="Uploading a replacement swaps the public link immediately and deletes the previous file."
       />
 
       {notice && <Notice tone={notice.tone} onDismiss={() => setNotice(null)}>{notice.text}</Notice>}

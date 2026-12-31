@@ -78,7 +78,7 @@ export default function Teams() {
           <h1 className={styles.title}>Teams</h1>
           <p className={styles.subtitle}>
             {view === 'teams'
-              ? 'Current season record for every team. Tap a team to see its roster.'
+              ? 'Current season record for every team'
               : 'Every player in the league. Search by player or team name.'}
           </p>
         </div>

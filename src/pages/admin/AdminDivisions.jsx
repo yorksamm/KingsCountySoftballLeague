@@ -81,7 +81,7 @@ export default function AdminDivisions() {
     <div>
       <AdminPageHeader
         title="Divisions"
-        description="Drag the handle (or focus it and press ↑ / ↓) to change the order divisions appear in throughout the app. The season is part of the name — e.g. “B 2026”."
+        description=""
       >
         <Button variant="primary" onClick={() => open(null)}>New division</Button>
       </AdminPageHeader>

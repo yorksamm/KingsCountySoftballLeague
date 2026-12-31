@@ -130,7 +130,7 @@ export default function AdminRoster() {
     <div>
       <AdminPageHeader
         title="Rosters"
-        description="Players shown on the public Teams page — each team's roster opens from its card, and there's a searchable list of everyone in the league. Jersey numbers are optional and unique within a team."
+        description="Players shown on the public Teams page. Jersey numbers are optional and unique within a team."
       >
         <Button onClick={() => setImportOpen(true)}>Import CSV</Button>
         <Button variant="primary" onClick={() => open(null)} disabled={!data?.teams?.length}>
@@ -269,7 +269,7 @@ export default function AdminRoster() {
                 onChange={(e) => setForm({ ...form, jersey_number: e.target.value })}
                 placeholder="12"
               />
-              <span className={formStyles.hint}>Optional. “00” is kept as written.</span>
+              <span className={formStyles.hint}>Optional.</span>
             </div>
           </div>
         </div>

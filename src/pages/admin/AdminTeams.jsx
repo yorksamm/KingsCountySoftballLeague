@@ -121,7 +121,7 @@ export default function AdminTeams() {
     <div>
       <AdminPageHeader
         title="Teams"
-        description="Team names must match your CSV files exactly. Renaming a team later is safe — games reference the team by its internal ID, so past results are never orphaned."
+        description="Team names must match your CSV files exactly. Renaming a team later is safe"
       >
         <Button onClick={() => setImportOpen(true)}>Import CSV</Button>
         <Button variant="primary" onClick={() => open(null)}>New team</Button>

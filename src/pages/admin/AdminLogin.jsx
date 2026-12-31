@@ -103,7 +103,7 @@ export default function AdminLogin() {
 
         <p className={styles.note}>
           There is no public sign-up. Accounts are created by the league
-          administrator in the Supabase dashboard under Authentication → Users.
+          administrator.
         </p>
 
         <Link to="/" className={styles.back}>← Back to the public site</Link>
